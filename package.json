@@ -1,0 +1,17 @@
+{
+  "name": "dtcd-design-system-demo",
+  "version": "1.0.0",
+  "description": "Demo of Design System setup using the Design Tokens Community Group Format and the terrazzo cli",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@terrazzo/cli": "^2.4.0",
+    "@terrazzo/plugin-css": "^2.4.0",
+    "@terrazzo/plugin-js": "^2.4.0"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "base": {
+    "brand": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "srgb",
+        "components": [
+          1,
+          0,
+          0.5404255390167236
+        ],
+        "alpha": 1,
+        "hex": "#FF008A"
+      },
+      "$description": "core brand color",
+      "$extensions": {
+        "com.figma.variableId": "VariableID:2001:24",
+        "com.figma.scopes": [
+          "ALL_SCOPES"
+        ]
+      }
+    }
+  },
+  "palette": {
+    "accent": {
+      "100": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.800000011920929,
+            0.9080851078033447
+          ],
+          "alpha": 1,
+          "hex": "#FFCCE8"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2037:27",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "500": {
+        "$type": "color",
+        "$value": "{base.brand}",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2001:25",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "900": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4000000059604645,
+            0,
+            0.21617022156715393
+          ],
+          "alpha": 1,
+          "hex": "#660037"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:2037:26",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ]
+        }
+      },
+      "neutral": {
+        "100": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9099999666213989,
+              0.8899999856948853,
+              0.8899999856948853
+            ],
+            "alpha": 1,
+            "hex": "#E8E3E3"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2037:28",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "500": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5249999761581421,
+              0.4749999940395355,
+              0.4749999940395355
+            ],
+            "alpha": 1,
+            "hex": "#867979"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2037:29",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        },
+        "900": {
+          "$type": "color",
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.20499999821186066,
+              0.19499999284744263,
+              0.19499999284744263
+            ],
+            "alpha": 1,
+            "hex": "#343232"
+          },
+          "$extensions": {
+            "com.figma.variableId": "VariableID:2037:30",
+            "com.figma.scopes": [
+              "ALL_SCOPES"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "brand-1-palette"
+  }
+}

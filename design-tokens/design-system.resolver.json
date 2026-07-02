@@ -1,0 +1,16 @@
+{
+	"name": "My DS",
+	"description": "v2.1 of the design system",
+	"version": "2025.10",
+	"sets": {
+		"colors": {
+			"description": "Color ramps and gradients",
+			"sources": [
+				{
+					"$ref": "foundation/palette.tokens.json"
+				}
+			]
+		}
+	},
+	"resolutionOrder": [{ "$ref": "#/sets/colors" }]
+}
