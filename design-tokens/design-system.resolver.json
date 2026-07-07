@@ -12,5 +12,18 @@
 			]
 		}
 	},
-	"resolutionOrder": [{ "$ref": "#/sets/colors" }]
+	"modifiers": {
+    "theme": {
+		"default":"light",
+      "contexts": {
+        "light": [{ "$ref": "theme/light.tokens.json" }],
+        "dark": [{ "$ref": "theme/dark.tokens.json" }]
+      }
+     }
+	},
+	"resolutionOrder": [
+		{ "$ref": "#/sets/colors" }		,
+		{ "$ref": "#/modifiers/theme" }
+
+	]
 }

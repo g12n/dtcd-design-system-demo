@@ -2,9 +2,20 @@ import { defineConfig } from '@terrazzo/cli';
 export default defineConfig({
   tokens: ['design-tokens/design-system.resolver.json'],
   plugins: [
-    css(),
+    css(
+      {permutations: [
+        {
+           input: {},
+           prepare: (contents) => `:root {\n  color-scheme: light dark;\n  ${contents}\n}`,
+         },
+         {
+           input: { theme: "dark" },
+           prepare: (contents) => `@media (prefers-color-scheme: "dark"){\n   :root {\n    color-scheme: dark;\n    ${contents}\n }\n}`,
+         },
+      ]}
+    ),
     js({
-      properties:["$value", "$description", "aliasOf"]
+      properties:["$value", "$description", "aliasOf", "group"]
     })
   ],
   outDir: './dist/',

@@ -3,12 +3,21 @@
  * ------------------------------------------- */
 
 :root {
-  /* core brand color */
-  --base-brand: rgb(100% 0% 54.043%);
-  --palette-accent-100: rgb(100% 80% 90.809%);
-  --palette-accent-500: var(--base-brand);
-  --palette-accent-900: rgb(40% 0% 21.617%);
-  --palette-accent-neutral-100: rgb(91% 89% 89%);
-  --palette-accent-neutral-500: rgb(52.5% 47.5% 47.5%);
-  --palette-accent-neutral-900: rgb(20.5% 19.5% 19.5%);
+  color-scheme: light dark;
+  --color-bg: var(--color-gray-200);
+  --color-gray-200: rgb(82% 82% 82%);
+  --color-gray-300: rgb(82% 82% 82%);
+  --color-gray-900: rgb(4% 4% 4%);
+  --color-text: var(--color-gray-900);
+}
+
+@media (prefers-color-scheme: "dark"){
+   :root {
+    color-scheme: dark;
+    --color-bg: var(--color-gray-900);
+    --color-gray-200: rgb(82% 82% 82%);
+    --color-gray-300: rgb(82% 82% 82%);
+    --color-gray-900: rgb(4% 4% 4%);
+    --color-text: var(--color-gray-200);
+ }
 }

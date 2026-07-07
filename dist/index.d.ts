@@ -9,18 +9,17 @@ import type {
 export const PERMUTATIONS: Record<string, TokenNormalizedSet>;
 
 type InputType = {
+  "theme": "light" | "dark";
 };
 
-export type Color = Pick<ColorTokenNormalized, "$value" | "$description" | "aliasOf">;
+export type Color = Pick<ColorTokenNormalized, "$value" | "$description" | "aliasOf" | "group">;
 
 export interface Tokens {
-  "base.brand": Color;
-  "palette.accent.100": Color;
-  "palette.accent.500": Color;
-  "palette.accent.900": Color;
-  "palette.accent.neutral.100": Color;
-  "palette.accent.neutral.500": Color;
-  "palette.accent.neutral.900": Color;
+  "color.bg": Color;
+  "color.gray.200": Color;
+  "color.gray.300": Color;
+  "color.gray.900": Color;
+  "color.text": Color;
 }
 
 /** Produce a token set from a given input. */
