@@ -16,10 +16,10 @@ export type Color = Pick<ColorTokenNormalized, "$value" | "$description" | "alia
 
 export interface Tokens {
   "color.bg": Color;
-  "color.gray.200": Color;
-  "color.gray.300": Color;
-  "color.gray.900": Color;
   "color.text": Color;
+  "palette.gray.200": Color;
+  "palette.gray.300": Color;
+  "palette.gray.900": Color;
 }
 
 /** Produce a token set from a given input. */

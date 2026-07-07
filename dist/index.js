@@ -3,18 +3,18 @@
  * ------------------------------------------- */
 export const PERMUTATIONS = {
   "{\"theme\":\"light\"}": {
-    "color.bg":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"aliasOf":"color.gray.200","group":{"id":"color","tokens":["color.bg","color.text"]}},
-    "color.gray.200":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"group":{"id":"color.gray","tokens":["color.gray.200","color.gray.300","color.gray.900"]}},
-    "color.gray.300":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"group":{"id":"color.gray","tokens":["color.gray.200","color.gray.300","color.gray.900"]}},
-    "color.gray.900":{"$value":{"colorSpace":"srgb","components":[0.04,0.04,0.04],"alpha":1},"group":{"id":"color.gray","tokens":["color.gray.200","color.gray.300","color.gray.900"]}},
-    "color.text":{"$value":{"colorSpace":"srgb","components":[0.04,0.04,0.04],"alpha":1},"aliasOf":"color.gray.900","group":{"id":"color","tokens":["color.bg","color.text"]}},
+    "color.bg":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"aliasOf":"palette.gray.200","group":{"id":"color","tokens":["color.bg","color.text"]}},
+    "color.text":{"$value":{"colorSpace":"srgb","components":[0.04,0.04,0.04],"alpha":1},"aliasOf":"palette.gray.900","group":{"id":"color","tokens":["color.bg","color.text"]}},
+    "palette.gray.200":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"group":{"id":"palette.gray","tokens":["palette.gray.200","palette.gray.300","palette.gray.900"]}},
+    "palette.gray.300":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"group":{"id":"palette.gray","tokens":["palette.gray.200","palette.gray.300","palette.gray.900"]}},
+    "palette.gray.900":{"$value":{"colorSpace":"srgb","components":[0.04,0.04,0.04],"alpha":1},"group":{"id":"palette.gray","tokens":["palette.gray.200","palette.gray.300","palette.gray.900"]}},
   },
   "{\"theme\":\"dark\"}": {
-    "color.bg":{"$value":{"colorSpace":"srgb","components":[0.04,0.04,0.04],"alpha":1},"aliasOf":"color.gray.900","group":{"id":"color","tokens":["color.bg","color.text"]}},
-    "color.gray.200":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"group":{"id":"color.gray","tokens":["color.gray.200","color.gray.300","color.gray.900"]}},
-    "color.gray.300":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"group":{"id":"color.gray","tokens":["color.gray.200","color.gray.300","color.gray.900"]}},
-    "color.gray.900":{"$value":{"colorSpace":"srgb","components":[0.04,0.04,0.04],"alpha":1},"group":{"id":"color.gray","tokens":["color.gray.200","color.gray.300","color.gray.900"]}},
-    "color.text":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"aliasOf":"color.gray.200","group":{"id":"color","tokens":["color.bg","color.text"]}},
+    "color.bg":{"$value":{"colorSpace":"srgb","components":[0.04,0.04,0.04],"alpha":1},"aliasOf":"palette.gray.900","group":{"id":"color","tokens":["color.bg","color.text"]}},
+    "color.text":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"aliasOf":"palette.gray.200","group":{"id":"color","tokens":["color.bg","color.text"]}},
+    "palette.gray.200":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"group":{"id":"palette.gray","tokens":["palette.gray.200","palette.gray.300","palette.gray.900"]}},
+    "palette.gray.300":{"$value":{"colorSpace":"srgb","components":[0.82,0.82,0.82],"alpha":1},"group":{"id":"palette.gray","tokens":["palette.gray.200","palette.gray.300","palette.gray.900"]}},
+    "palette.gray.900":{"$value":{"colorSpace":"srgb","components":[0.04,0.04,0.04],"alpha":1},"group":{"id":"palette.gray","tokens":["palette.gray.200","palette.gray.300","palette.gray.900"]}},
   },
 };
 const INPUT_DEFAULTS = {"theme":"light"};

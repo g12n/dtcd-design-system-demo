@@ -22,7 +22,7 @@
      }
 	},
 	"resolutionOrder": [
-		{ "$ref": "#/sets/colors" }		,
+		{ "$ref": "#/sets/colors" },
 		{ "$ref": "#/modifiers/theme" }
 
 	]

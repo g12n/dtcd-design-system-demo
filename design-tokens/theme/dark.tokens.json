@@ -1,6 +1,6 @@
 {
   "color": {
-    "bg": { "$value": "{color.gray.900}", "$type": "color" },
-    "text": { "$value": "{color.gray.200}", "$type": "color" }
+    "bg": { "$value": "{palette.gray.900}", "$type": "color" },
+    "text": { "$value": "{palette.gray.200}", "$type": "color" }
   }
 }

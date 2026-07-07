@@ -5,12 +5,20 @@ export default defineConfig({
     css(
       {permutations: [
         {
-           input: {},
+           input: { },
            prepare: (contents) => `:root {\n  color-scheme: light dark;\n  ${contents}\n}`,
+          exclude: ["color.**"]
+        },
+        {
+           input: {theme: "light" },
+           prepare: (contents) => `:root {\n  color-scheme: light dark;\n  ${contents}\n}`,
+          exclude: ["palette.**"]
          },
          {
            input: { theme: "dark" },
            prepare: (contents) => `@media (prefers-color-scheme: "dark"){\n   :root {\n    color-scheme: dark;\n    ${contents}\n }\n}`,
+           exclude: ["palette.**"]
+
          },
       ]}
     ),
